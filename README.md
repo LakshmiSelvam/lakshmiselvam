@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi 👋, I'm Lakshmi Selvam
 
-<!--
-**LakshmiSelvam/lakshmiselvam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Senior Full-Stack Developer with 5+ years of experience building scalable web, desktop, and mobile applications.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- Frontend: React.js, TypeScript, JavaScript, HTML5, CSS3
+- Backend: Node.js, Express.js, NestJS
+- Mobile: React Native
+- Desktop: Electron.js
+- Databases: MongoDB, PostgreSQL, MySQL
+- Tools: Git, GitHub, Docker, Firebase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- LinkedIn:https://www.linkedin.com/in/lakshmi-selvam-950813189/
+- Email: lakshmiselvamcse@gmail.com
